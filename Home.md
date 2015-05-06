@@ -1,4 +1,4 @@
-# Welcome to Stream
+# Stream
 
 ## About Stream
 
