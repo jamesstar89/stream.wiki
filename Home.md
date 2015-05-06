@@ -8,7 +8,7 @@ Stream is a decentralised micro-platform streaming software.
 
 As life picks up and weeks become a blur, it makes sense to have a tool that helps you rather than a hindrance. Stream helps you become untied from annoying advertising, bad profiles and numerous features you most likely won't use, did I also mention not having to manage countless privacy settings? Stream has been tailored for the average person, not an IT Genius.
 
-**Calling all developers - Stream is in need of your expertise in testing our base product offering.**
+**Calling all developers - Stream is in need of your expertise in testing the base product offering.**
 
 I hope you may take up this challenge, Stream has not been jam packed full of features, but quite the opposite, it's more or less a skeleton of the final product, a glimpse into the future.
 
