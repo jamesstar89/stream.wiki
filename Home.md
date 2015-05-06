@@ -2,7 +2,7 @@
 
 ## About Stream
 
-Stream is a decentralised micro-platform streaming software.
+_Stream is a decentralised micro-platform streaming software._
 
 > In other words, Stream is not your traditional web format with a header, body and footer but a stream of chronological ordered post, each post has an image and some text. Stream is a decentralised system that can be  managed and hosted by the individual rather than through a large social network or commercial outfit, giving you complete control of everything on your page. With the base development of Stream well under way, Puff Stream is also developing a way in-which decentralised streams can also opt in to share selected post with other users, for example, John has post about cycling but would also like to share post about surfing from Paul's Stream. Upon Paul's approval John can now share post about surfing on his cycling stream. 
 
