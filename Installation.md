@@ -5,21 +5,21 @@ On its way...
 
 #### Step 1
 
-First step, install Mamp.
+Install MAMP and go to the following directory:
 
-Go to the following directory:
-
+```
 Macintosh HD > Applications > MAMP > conf > apache
+```
 
-In here there are x2 files you will be updating:
+Update the following files:
 
 * httpd.conf
 * extra > httpd-vhosts.conf
 
-In httpd.conf, uncomment the hash before...
+In httpd.conf, remove the hash before this line to include it:
 Include /Applications/MAMP/conf/apache/extra/httpd-vhosts.conf, save file.
 
-Then in httpd-vhosts.conf, update the following at bottom of document:
+In httpd-vhosts.conf, update/add the following to the bottom of this file:
 
 ```
 <VirtualHost *:9999>
@@ -35,7 +35,7 @@ Then in httpd-vhosts.conf, update the following at bottom of document:
            
 <VirtualHost *:9999>
     DocumentRoot "/Users/username/Labs/stream-base-product/public"
-    ServerName base-product.dev
+    ServerName baseproduct.dev
 	<Directory /Users/username/Labs/stream-base-product/public>
 	    Options Indexes FollowSymLinks
 	    AllowOverride All
@@ -47,7 +47,11 @@ Then in httpd-vhosts.conf, update the following at bottom of document:
 
 #### Step 2
 
-Coming...
+Update the host file:
+
+```
+http://127.0.0.1   baseproduct.dev
+```
 
 #### Step 3
 
