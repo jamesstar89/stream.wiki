@@ -68,7 +68,5 @@ Stream Admin: u - youremail@youremail.com | p - password
 
 **Start streaming.**
 
-Coming...
-
 ### GoDaddy
 On its way...
