@@ -18,7 +18,7 @@ Update the following files:
 
 In httpd.conf, remove the hash before this line:
 
-*Include /Applications/MAMP/conf/apache/extra/httpd-vhosts.conf*, save file.
+**Include /Applications/MAMP/conf/apache/extra/httpd-vhosts.conf**, save file.
 
 In httpd-vhosts.conf, update/add the following to the bottom of this file:
 
