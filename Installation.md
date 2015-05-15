@@ -57,7 +57,7 @@ http://127.0.0.1   baseproduct.dev
 
 Browse to http://baseproduct.dev in your browser.
 
-#### Start streaming
+**Start streaming**
 
 Coming...
 
