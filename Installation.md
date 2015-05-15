@@ -23,7 +23,7 @@ In httpd.conf, remove the hash before this line:
 In httpd-vhosts.conf, update/add the following to the bottom of this file:
 
 ```
-<VirtualHost *:9999>
+<VirtualHost *:8888>
     DocumentRoot /Applications/MAMP/htdocs
     ServerName localhost
 	<Directory /Applications/MAMP/htdocs>
@@ -34,7 +34,7 @@ In httpd-vhosts.conf, update/add the following to the bottom of this file:
 	</Directory>
 </VirtualHost>
            
-<VirtualHost *:9999>
+<VirtualHost *:8888>
     DocumentRoot "/Applications/MAMP/htdocs/streambaseproductv0.01/public"
     ServerName baseproduct.dev
 	<Directory /Applications/MAMP/htdocs/streambaseproductv0.01/public>
@@ -46,11 +46,15 @@ In httpd-vhosts.conf, update/add the following to the bottom of this file:
 </VirtualHost>
 ```
 
+Clone stream into the htdocs folder.
+
 #### Step 2
 
 Update the host file:
 
 ```
+/etc
+
 http://127.0.0.1   baseproduct.dev
 ```
 
