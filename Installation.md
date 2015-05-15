@@ -47,10 +47,10 @@ Clone stream into www folder.
 
 #### Step 2
 
-Update the host file:
+Update the hosts file:
 
 ```
-/etc
+C:/Windows/System32/drivers/etc
 
 http://127.0.0.1   baseproduct.dev
 ```
@@ -114,7 +114,7 @@ Clone stream into htdocs folder.
 
 #### Step 2
 
-Update the host file:
+Update the hosts file:
 
 ```
 /etc
