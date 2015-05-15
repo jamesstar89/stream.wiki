@@ -88,8 +88,8 @@ In httpd-vhosts.conf, add the following to the bottom of the file:
 
 ```
 <VirtualHost *:8888>
-    DocumentRoot /Applications/MAMP/htdocs
-    ServerName localhost
+   DocumentRoot /Applications/MAMP/htdocs
+   ServerName localhost
    <Directory /Applications/MAMP/htdocs>
 	Options Indexes FollowSymLinks
 	AllowOverride All
@@ -99,8 +99,8 @@ In httpd-vhosts.conf, add the following to the bottom of the file:
 </VirtualHost>
            
 <VirtualHost *:8888>
-    DocumentRoot "/Applications/MAMP/htdocs/streambaseproductv0.01/public"
-    ServerName baseproduct.dev
+   DocumentRoot "/Applications/MAMP/htdocs/streambaseproductv0.01/public"
+   ServerName baseproduct.dev
    <Directory /Applications/MAMP/htdocs/streambaseproductv0.01/public>
 	Options Indexes FollowSymLinks
 	AllowOverride All
