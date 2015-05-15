@@ -11,6 +11,8 @@ Install MAMP and go to the following directory:
 Macintosh HD > Applications > MAMP > conf > apache
 ```
 
+Clone stream into the htdocs folder.
+
 Update the following files:
 
 * httpd.conf
@@ -46,8 +48,6 @@ In httpd-vhosts.conf, update/add the following to the bottom of this file:
 </VirtualHost>
 ```
 
-Clone stream into the htdocs folder.
-
 #### Step 2
 
 Update the host file:
@@ -61,6 +61,10 @@ http://127.0.0.1   baseproduct.dev
 #### Step 3
 
 Browse to http://baseproduct.dev in your browser.
+
+```
+Stream Admin: u - youremail@youremail.com | p - password
+```
 
 **Start streaming.**
 
