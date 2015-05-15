@@ -43,7 +43,7 @@ In httpd-vhosts.conf, add the following to the bottom of the file:
 </VirtualHost>
 ```
 
-Clone stream into www folder.
+Clone Stream into **www** folder.
 
 #### Step 2
 
@@ -110,7 +110,7 @@ In httpd-vhosts.conf, add the following to the bottom of the file:
 </VirtualHost>
 ```
 
-Clone stream into htdocs folder.
+Clone Stream into **htdocs** folder.
 
 #### Step 2
 
