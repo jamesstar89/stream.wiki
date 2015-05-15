@@ -16,7 +16,7 @@ Update the following files:
 * httpd.conf
 * extra > httpd-vhosts.conf
 
-In httpd.conf, remove the hash before this line to include it:
+In httpd.conf, remove the hash before this line:
 
 Include /Applications/MAMP/conf/apache/extra/httpd-vhosts.conf, save file.
 
