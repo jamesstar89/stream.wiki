@@ -35,9 +35,9 @@ In httpd-vhosts.conf, update/add the following to the bottom of this file:
 </VirtualHost>
            
 <VirtualHost *:9999>
-    DocumentRoot "/Users/username/Labs/stream-base-product/public"
+    DocumentRoot "/Applications/MAMP/htdocs/streambaseproductv0.01/public"
     ServerName baseproduct.dev
-	<Directory /Users/username/Labs/stream-base-product/public>
+	<Directory /Applications/MAMP/htdocs/streambaseproductv0.01/public>
 	    Options Indexes FollowSymLinks
 	    AllowOverride All
         Order allow,deny
