@@ -1,7 +1,71 @@
-### Wamp
-On its way...
+### WAMP
 
-### Mamp
+#### Step 1
+
+Install WAMP and go to the following directory:
+
+```
+C > wamp > bin > apache > apache2.4.x > conf
+```
+
+Update the following files:
+
+* httpd.conf
+* extra > httpd-vhosts.conf
+
+In httpd.conf, remove the hash before this line:
+
+**Include conf/extra/httpd-vhosts.conf**, save file.
+
+In httpd-vhosts.conf, add the following to the bottom of the file:
+
+```
+<VirtualHost *:80>
+   ServerName localhost
+   DocumentRoot "C:/wamp/www"
+   <Directory "C:/wamp/www">
+	Options Indexes FollowSymLinks
+	AllowOverride All
+        Order allow,deny
+        Allow from all
+   </Directory>
+</VirtualHost>
+
+<VirtualHost *:80>
+   DocumentRoot "c:/wamp/www/streambaseproductv0.01/public"
+   ServerName baseproduct.dev
+   <Directory "c:/wamp/www/streambaseproductv0.01/public">
+	Options Indexes FollowSymLinks
+	AllowOverride All
+        Order allow,deny
+        Allow from all
+   </Directory>
+</VirtualHost>
+```
+
+Clone stream into www folder.
+
+#### Step 2
+
+Update the host file:
+
+```
+/etc
+
+http://127.0.0.1   baseproduct.dev
+```
+
+#### Step 3
+
+Browse to http://baseproduct.dev in your browser.
+
+```
+Stream Admin: u - youremail@youremail.com | p - password
+```
+
+**Start streaming.**
+
+### MAMP
 
 #### Step 1
 
@@ -10,8 +74,6 @@ Install MAMP and go to the following directory:
 ```
 Macintosh HD > Applications > MAMP > conf > apache
 ```
-
-Clone stream into the htdocs folder.
 
 Update the following files:
 
@@ -22,7 +84,7 @@ In httpd.conf, remove the hash before this line:
 
 **Include /Applications/MAMP/conf/apache/extra/httpd-vhosts.conf**, save file.
 
-In httpd-vhosts.conf, update/add the following to the bottom of this file:
+In httpd-vhosts.conf, add the following to the bottom of the file:
 
 ```
 <VirtualHost *:8888>
@@ -31,8 +93,8 @@ In httpd-vhosts.conf, update/add the following to the bottom of this file:
 	<Directory /Applications/MAMP/htdocs>
 	    Options Indexes FollowSymLinks
 	    AllowOverride All
-        Order allow,deny
-        Allow from all
+            Order allow,deny
+            Allow from all
 	</Directory>
 </VirtualHost>
            
@@ -42,11 +104,13 @@ In httpd-vhosts.conf, update/add the following to the bottom of this file:
 	<Directory /Applications/MAMP/htdocs/streambaseproductv0.01/public>
 	    Options Indexes FollowSymLinks
 	    AllowOverride All
-        Order allow,deny
-        Allow from all
+            Order allow,deny
+            Allow from all
 	</Directory>
 </VirtualHost>
 ```
+
+Clone stream into htdocs folder.
 
 #### Step 2
 
