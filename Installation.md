@@ -45,6 +45,8 @@ In httpd-vhosts.conf, add the following to the bottom of the file:
 
 Clone Stream into **www** folder.
 
+Update settings.php.
+
 #### Step 2
 
 Update the hosts file:
@@ -111,6 +113,8 @@ In httpd-vhosts.conf, add the following to the bottom of the file:
 ```
 
 Clone Stream into **htdocs** folder.
+
+Update settings.php.
 
 #### Step 2
 
