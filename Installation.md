@@ -45,7 +45,11 @@ In httpd-vhosts.conf, add the following to the bottom of the file:
 
 Clone Stream into **www** folder.
 
-Update settings.php.
+Update **settings.php**:
+
+```
+C > streambaseproductv0.01 > app > config > settings.php
+```
 
 #### Step 2
 
@@ -114,7 +118,11 @@ In httpd-vhosts.conf, add the following to the bottom of the file:
 
 Clone Stream into **htdocs** folder.
 
-Update settings.php.
+Update **settings.php**:
+
+```
+C > streambaseproductv0.01 > app > config > settings.php
+```
 
 #### Step 2
 
