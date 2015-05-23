@@ -32,9 +32,9 @@ In httpd-vhosts.conf, add the following to the bottom of the file:
 </VirtualHost>
 
 <VirtualHost *:80>
-   DocumentRoot "c:/wamp/www/streambaseproductv0.01/public"
+   DocumentRoot "c:/wamp/www/streambaseproduct/public"
    ServerName baseproduct.dev
-   <Directory "c:/wamp/www/streambaseproductv0.01/public">
+   <Directory "c:/wamp/www/streambaseproduct/public">
 	Options Indexes FollowSymLinks
 	AllowOverride All
 	Order allow,deny
@@ -48,7 +48,7 @@ Clone Stream into **www** folder.
 Update **settings.php**:
 
 ```
-C > streambaseproductv0.01 > app > config > settings.php
+C > streambaseproduct > app > config > settings.php
 ```
 
 #### Step 2
@@ -105,9 +105,9 @@ In httpd-vhosts.conf, add the following to the bottom of the file:
 </VirtualHost>
            
 <VirtualHost *:8888>
-   DocumentRoot "/Applications/MAMP/htdocs/streambaseproductv0.01/public"
+   DocumentRoot "/Applications/MAMP/htdocs/streambaseproduct/public"
    ServerName baseproduct.dev
-   <Directory /Applications/MAMP/htdocs/streambaseproductv0.01/public>
+   <Directory /Applications/MAMP/htdocs/streambaseproduct/public>
 	Options Indexes FollowSymLinks
 	AllowOverride All
 	Order allow,deny
@@ -121,7 +121,7 @@ Clone Stream into **htdocs** folder.
 Update **settings.php**:
 
 ```
-C > streambaseproductv0.01 > app > config > settings.php
+C > streambaseproduct > app > config > settings.php
 ```
 
 #### Step 2
