@@ -144,9 +144,9 @@ Stream Admin: u - youremail@youremail.com | p - password
 
 **Start streaming.**
 
-#### MAMP Issues
+##### MAMP Issues
 
-MAMP not starting up on Yosemite.
+**MAMP not starting up on Yosemite.**
 
 Workaround for the 10.10 Preview 5 bug: Rename the file “envvars” located in into “_envvars”.
 
