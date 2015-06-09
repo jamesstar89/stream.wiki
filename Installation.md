@@ -144,7 +144,7 @@ Stream Admin: u - youremail@youremail.com | p - password
 
 **Start streaming.**
 
-##### MAMP Issues
+#### MAMP Issues
 
 **MAMP not starting up on Yosemite.**
 
