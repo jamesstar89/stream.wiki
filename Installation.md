@@ -144,11 +144,13 @@ Stream Admin: u - youremail@youremail.com | p - password
 
 **Start streaming.**
 
+***
+
 #### Common problems with MAMP
 
 **MAMP not starting up on Yosemite.**
 
-Workaround for the 10.10 Preview 5 bug: Rename the file “envvars” located in into “_envvars”.
+Workaround for the 10.10 Preview 5 bug: Rename the file “envvars” to “_envvars”.
 
 ### IIS
 On its way...
