@@ -12,7 +12,7 @@ I hope you may take up this challenge, Stream has not been jam packed full of fe
 
 Stream examples may include, sports, interest, hobbies, friends, groups, family, organisations, holidays, start-ups and portfolios.
 
-### About Puff Stream
+#### About Puff Stream
 
 Puff Stream is the author and publishing entity for Stream Software and related code.
 
