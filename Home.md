@@ -12,6 +12,6 @@ Stream examples may include, sports, interest, hobbies, friends, groups, family,
 
 ### Puff Stream
 
-Puff Stream is the author and publishing entity for Stream Software and related code.
+Developers of Stream, FREE Open Source Software.
 
 For more documentation: [Stream docs @ Atlassian](https://puffstream.atlassian.net)
