@@ -1,4 +1,4 @@
-# About Stream
+# Stream
 
 **With Stream you can write something, then watch the web come to you.**
  
@@ -10,7 +10,7 @@ I hope you may take up this challenge, Stream has not been jam packed full of fe
 
 Stream examples may include, sports, interest, hobbies, friends, groups, family, organisations, holidays, start-ups and portfolios.
 
-#### About Puff Stream
+### Puff Stream
 
 Puff Stream is the author and publishing entity for Stream Software and related code.
 
