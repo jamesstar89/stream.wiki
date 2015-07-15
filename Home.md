@@ -1,6 +1,4 @@
-# Stream
-
-## About Stream
+# About Stream
 
 **With Stream you can write something, then watch the web come to you.**
  
