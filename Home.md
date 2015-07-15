@@ -1,6 +1,6 @@
 # Stream
 
-## With Stream you can write something, then watch the web come to you.
+### With Stream you can write something, then watch the web come to you.
  
 > We’ve designed Stream to make writing anything fun and easy. Publish stuff on your own stream, or create multiple streams. It’s free, simple to customise and completely open source.
 
@@ -10,7 +10,7 @@ I hope you may take up this challenge, Stream has not been jam packed full of fe
 
 Stream examples may include, sports, interest, hobbies, friends, groups, family, organisations, holidays, start-ups and portfolios.
 
-### Puff Stream
+#### Puff Stream
 
 Developers of Stream, FREE Open Source Software.
 
