@@ -1,8 +1,8 @@
 # Stream
 
-> With Stream you can write something, then watch the web come to you.
+**With Stream you can write something, then watch the web come to you.**
  
-We’ve designed Stream to make writing anything fun and easy. Publish stuff on your own stream, or create multiple streams. It’s free, simple to customise and completely open source.
+> We’ve designed Stream to make writing anything fun and easy. Publish stuff on your own stream, or create multiple streams. It’s free, simple to customise and completely open source.
 
 **Calling all developers - Stream is in need of your expertise in testing the base product offering.**
 
