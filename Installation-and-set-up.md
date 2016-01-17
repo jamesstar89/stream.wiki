@@ -5,4 +5,4 @@
 5. Run php artisan key:generate
 5. Run gulp at the root
 6. Run php artisan serve
-7. xx
+7. Run migration
